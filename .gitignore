@@ -1,0 +1,19 @@
+# 私钥 / 敏感数据（不要提交、不要分发）
+passphrase.txt
+config.json
+
+# 逆向调查脚本（含账号/密钥等本机信息，仅本地保留）
+research/
+
+# 运行时产物（导出的聊天记录）
+[0-9][0-9][0-9][0-9]-[0-9][0-9]-[0-9][0-9]*.md
+today_*.md
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# 系统
+.DS_Store

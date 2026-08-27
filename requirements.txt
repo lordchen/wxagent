@@ -1,0 +1,5 @@
+flask>=3.0
+frida>=17.0
+frida-tools>=13.0
+pycryptodome>=3.19
+zstandard>=0.22
